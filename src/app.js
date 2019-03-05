@@ -1,6 +1,6 @@
 let browserUpdate = require('browser-update/update.npm.js');
 let template = require('./message.pug');
-let styles = require('./styles.scss')
+require('./styles.scss')
 
 let config = {
   required: {
