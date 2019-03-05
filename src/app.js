@@ -1,6 +1,5 @@
 let browserUpdate = require('browser-update/update.npm.js');
 let template = require('./message.pug');
-require('./styles.scss')
 
 let config = {
   required: {
@@ -18,11 +17,12 @@ let config = {
   reminder: 0,
   reminderClosed: 1,
   onshow: function () {
-    addTemplate();
+    // addTemplate();
   },
 };
 
 function addTemplate() {
+  require('./styles.scss')
   let body = document.querySelector('body');
   let child = document.createElement('div');
   child.innerHTML = template();
